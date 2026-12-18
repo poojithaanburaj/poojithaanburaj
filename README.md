@@ -1,321 +1,136 @@
+
 <div align="center">
 
-<!-- MIDNIGHT PURPLE HEADER -->
+<h1>💜 POOJITHA ANBURAJ</h1>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;height=220&amp;color=0:09060F,45:160B2B,75:4B168C,100:6C3BDB&amp;fontColor=FFFFFF&amp;fontSize=42&amp;fontAlignY=38&amp;desc=ASPIRING%20AI%20ENGINEER%20%7C%20AI%20%26%20DATA%20SCIENCE&amp;descSize=15&amp;descAlignY=60&amp;animation=fadeIn" />
+<h3>AI &amp; Data Science Student | Aspiring AI Engineer</h3>
 
-</div>
+<p>
+  <a href="https://github.com/poojithaanburaj">
+    <img src="https://img.shields.io/badge/GitHub-09060F?style=for-the-badge&amp;logo=github&amp;logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/poojitha-anburaj-842166327">
+    <img src="https://img.shields.io/badge/LinkedIn-6C3BDB?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" />
+  </a>
+  <a href="mailto:Poojithaanburaj@gmail.com">
+    <img src="https://img.shields.io/badge/Email-4B168C?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" />
+  </a>
+</p>
 
-# Hey there, I'm Poojitha 👋
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=8B5CF6&center=true&vCenter=true&width=650&lines=Aspiring+AI+Engineer;AI+%26+Data+Science+Student;Python+Developer;Machine+Learning+Enthusiast;Data+Analytics+Enthusiast;Building+Intelligent+Solutions" />
-
-**Turning curiosity into code and ideas into intelligent solutions.**
-
-<br/>
-
-<a href="https://github.com/poojithaanburaj">
-<img src="https://img.shields.io/badge/GitHub-09060F?style=for-the-badge&logo=github&logoColor=8B5CF6"/>
-</a>
-<a href="https://www.linkedin.com/in/poojitha-anburaj-842166327">
-<img src="https://img.shields.io/badge/LinkedIn-09060F?style=for-the-badge&logo=linkedin&logoColor=8B5CF6"/>
-</a>
-<a href="mailto:Poojithaanburaj@gmail.com">
-<img src="https://img.shields.io/badge/Email-09060F?style=for-the-badge&logo=gmail&logoColor=8B5CF6"/>
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=poojithaanburaj&label=PROFILE%20VIEWS&color=6C3BDB&style=for-the-badge"/>
-
-<img src="https://img.shields.io/github/followers/poojithaanburaj?label=FOLLOWERS&style=for-the-badge&color=6C3BDB&labelColor=09060F"/>
-
-<img src="https://img.shields.io/badge/AI%20%26%20DATA%20SCIENCE-ASPIRING%20AI%20ENGINEER-6C3BDB?style=for-the-badge&labelColor=09060F"/>
-
-<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fpoojithaanburaj&query=%24.public_repos&label=PUBLIC%20REPOSITORIES&color=6C3BDB&labelColor=09060F&style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=poojithaanburaj&amp;label=PROFILE%20VIEWS&amp;color=6C3BDB&amp;style=for-the-badge" />
 
 </div>
 
 ---
 
-<h2 align="center">✦ ABOUT ME ✦</h2>
+## 🖤 ABOUT ME
+
+Hi! I'm **Poojitha**, an Artificial Intelligence and Data Science student interested in building intelligent solutions.
+
+- 🎓 B.Tech Artificial Intelligence and Data Science
+- 🏫 Annapoorana Engineering College
+- 🤖 Aspiring AI Engineer
+- 🧠 Interested in Artificial Intelligence and Machine Learning
+- 📊 Exploring Data Science and Data Analytics
+- 💻 Interested in developing real-world projects
+- 🌱 Continuously learning new technologies
+
+---
+
+## 💜 TECHNICAL SKILLS
+
+### Programming Languages
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,java,dart&amp;theme=dark" />
+</p>
+
+### AI and Data Science
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,numpy,pandas&amp;theme=dark" />
+</p>
+
+### Web Development and Tools
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=html,css,js,fastapi,postgres,flutter,git,github,vscode&amp;theme=dark" />
+</p>
+
+---
+
+## 🚀 FEATURED PROJECT
+
+<div align="center">
+
+<h3>🧠 SMARTASSIST</h3>
+
+**An AI-Powered Community Assistance and Case Management Platform**
+
+A platform designed to classify community assistance requests and connect people in need with verified NGOs, shelters, volunteers and social workers.
+
+<p>
+<img src="https://img.shields.io/badge/Python-09060F?style=for-the-badge&amp;logo=python" />
+<img src="https://img.shields.io/badge/FastAPI-4B168C?style=for-the-badge&amp;logo=fastapi" />
+<img src="https://img.shields.io/badge/PostgreSQL-09060F?style=for-the-badge&amp;logo=postgresql" />
+</p>
+
+<a href="https://github.com/poojithaanburaj/smartassist-community-support-">
+<img src="https://img.shields.io/badge/EXPLORE%20SMARTASSIST-6C3BDB?style=for-the-badge&amp;logo=github" />
+</a>
+
+</div>
+
+---
+
+## 🧊 OTHER PROJECTS
 
 <table>
 <tr>
-<td width="65%" valign="middle">
+<td width="50%" valign="top">
 
-### Hello, I'm Poojitha Anburaj!
+### 🛒 Amazon Product Recommendation System
 
-I'm a passionate **3rd-year B.Tech Artificial Intelligence and Data Science student** at **Annapoorana Engineering College**, Tamil Nadu, India.
-
-I'm enthusiastic about exploring emerging technologies and developing intelligent solutions to real-world problems.
-
-- 🎓 Pursuing B.Tech in Artificial Intelligence and Data Science.
-- 💻 Learning Python, Java and Dart.
-- 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 📊 Interested in Data Science and Data Analytics.
-- 🚀 Developing practical projects and applications.
-- 🧠 Exploring Generative AI and Deep Learning.
-- 🌱 Continuously improving my technical skills.
-- 🎯 Aspiring to become an AI Engineer.
-
-**My Goal:** Transform innovative ideas into meaningful technology through continuous learning, experimentation and development.
-
-</td>
-
-<td width="35%" align="center" valign="middle">
-
-<img width="100%" src="https://github.com/poojithaanburaj.png" alt="Poojitha Anburaj"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/AI%20%26%20DS-STUDENT-6C3BDB?style=for-the-badge&labelColor=09060F"/>
-
-<img src="https://img.shields.io/badge/ASPIRING-AI%20ENGINEER-8B5CF6?style=for-the-badge&labelColor=09060F"/>
-
-</td>
-</tr>
-</table>
-
----
-
-<h2 align="center">✦ TECHNICAL SKILLS ✦</h2>
-
-<p align="center">
-<i>Technologies I'm learning, exploring and working with.</i>
-</p>
-
-### 💻 Programming Languages
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,java,dart&theme=dark"/>
-</p>
-
-### 🤖 AI & Data Science
-
-<p align="center">
-<img src="https://img.shields.io/badge/NumPy-09060F?style=for-the-badge&logo=numpy&logoColor=8B5CF6"/>
-<img src="https://img.shields.io/badge/Pandas-09060F?style=for-the-badge&logo=pandas&logoColor=8B5CF6"/>
-<img src="https://img.shields.io/badge/Scikit--learn-09060F?style=for-the-badge&logo=scikitlearn&logoColor=8B5CF6"/>
-<img src="https://img.shields.io/badge/TensorFlow-09060F?style=for-the-badge&logo=tensorflow&logoColor=8B5CF6"/>
-</p>
-
-### ⚙️ Backend & Database
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=fastapi,postgres&theme=dark"/>
-</p>
-
-### 🛠️ Tools & Platforms
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=github,vscode,flutter&theme=dark"/>
-</p>
-
----
-
-<h2 align="center">✦ FEATURED PROJECTS ✦</h2>
-
-<p align="center">
-<i>Ideas transformed into practical technology.</i>
-</p>
-
-### 01. SMARTASSIST
-
-<p align="center">
-<img src="https://img.shields.io/badge/FEATURED%20PROJECT-6C3BDB?style=for-the-badge&labelColor=09060F"/>
-</p>
-
-**SMARTASSIST – An AI-Powered Community Assistance and Case Management Platform**
-
-An AI-powered community assistance platform designed to classify assistance requests and connect people in need with verified NGOs, shelters, volunteers and social workers.
-
-**Technology Stack**
-
-<p>
-<img src="https://img.shields.io/badge/Python-09060F?style=flat-square&logo=python&logoColor=8B5CF6"/>
-<img src="https://img.shields.io/badge/FastAPI-09060F?style=flat-square&logo=fastapi&logoColor=8B5CF6"/>
-<img src="https://img.shields.io/badge/PostgreSQL-09060F?style=flat-square&logo=postgresql&logoColor=8B5CF6"/>
-<img src="https://img.shields.io/badge/HTML5-09060F?style=flat-square&logo=html5&logoColor=8B5CF6"/>
-<img src="https://img.shields.io/badge/CSS3-09060F?style=flat-square&logo=css3&logoColor=8B5CF6"/>
-<img src="https://img.shields.io/badge/JavaScript-09060F?style=flat-square&logo=javascript&logoColor=8B5CF6"/>
-<img src="https://img.shields.io/badge/AI-09060F?style=flat-square&logo=probot&logoColor=8B5CF6"/>
-</p>
-
-<p>
-<a href="https://github.com/poojithaanburaj/smartassist-community-support-">
-<img src="https://img.shields.io/badge/EXPLORE%20SMARTASSIST-6C3BDB?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
-
----
-
-### 02. Amazon Product Recommendation System
-
-A project focused on product recommendations using the Amazon product recommendation system concept.
+Product recommendation project.
 
 <a href="https://github.com/poojithaanburaj/amazon-product-recommendation-system">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-4B168C?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-6C3BDB?style=for-the-badge" />
 </a>
 
----
+</td>
+<td width="50%" valign="top">
 
-### 03. AI Disaster Rescue Robot Simulator
+### 🤖 AI Disaster Rescue Robot Simulator
 
-An AI-related project focused on disaster rescue robot simulation.
+AI and disaster rescue robotics simulator project.
 
 <a href="https://github.com/poojithaanburaj/AI_Disaster_Rescue_robot_simulator">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-4B168C?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-6C3BDB?style=for-the-badge" />
 </a>
 
----
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### 04. COVID-19 Graph Analyzer
+### 📊 COVID-19 Graph Analyzer
 
-A project focused on graph-based analysis of COVID-19-related data.
+Graph-based COVID-19 analysis project.
 
 <a href="https://github.com/poojithaanburaj/covid19_graph_analyzer">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-4B168C?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-6C3BDB?style=for-the-badge" />
 </a>
 
----
-
-### 🚀 More Projects Coming Soon
-
-I'm continuously developing my technical skills and exploring new project ideas.
-
-<details>
-<summary><b>📌 Future Project Template</b></summary>
-
-
-### Project Name
-
-Short description of the project.
-
-**Technologies:**
-- Technology 1
-- Technology 2
-
-**Features:**
-- Feature 1
-- Feature 2
-
-**Repository:**
-[View Project](YOUR_REPOSITORY_URL)
-
-
-</details>
-
----
-
-<h2 align="center">✦ GITHUB STATISTICS ✦</h2>
-
-<p align="center">
-<i>My coding journey and contribution activity.</i>
-</p>
-
-<div align="center">
-
-### 📊 GitHub Overview
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=poojithaanburaj&show_icons=true&hide_border=true&bg_color=09060F&title_color=8B5CF6&text_color=C9B8F5&icon_color=6C3BDB&ring_color=6C3BDB&include_all_commits=true"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=poojithaanburaj&layout=compact&hide_border=true&bg_color=09060F&title_color=8B5CF6&text_color=C9B8F5&langs_count=8"/>
-
-### 🔥 Contribution Streak
-
-<img width="65%" src="https://streak-stats.demolab.com?user=poojithaanburaj&theme=dark&hide_border=true&background=09060F&ring=6C3BDB&fire=8B5CF6&currStreakLabel=8B5CF6&sideLabels=C9B8F5&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9B91AD"/>
-
-### 📈 Contribution Activity
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=poojithaanburaj&bg_color=09060F&color=C9B8F5&line=6C3BDB&point=8B5CF6&area=true&hide_border=true&custom_title=Contribution%20Activity"/>
-
-</div>
-
----
-
-<h2 align="center">✦ CONTRIBUTION SNAKE ✦</h2>
-
-<p align="center">
-<i>Every contribution is a step forward in my coding journey.</i>
-</p>
-
-<div align="center">
-
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/poojithaanburaj/poojithaanburaj/output/github-contribution-grid-snake-dark.svg"/>
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/poojithaanburaj/poojithaanburaj/output/github-contribution-grid-snake.svg"/>
-<img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/poojithaanburaj/poojithaanburaj/output/github-contribution-grid-snake.svg"/>
-</picture>
-
-</div>
-
----
-
-<h2 align="center">✦ CURRENTLY LEARNING ✦</h2>
-
-<p align="center">
-<i>Growing my knowledge and strengthening my development skills.</i>
-</p>
-
-<table align="center">
-<tr>
-<td align="center" width="50%">
-
-### 🐍 Advanced Python
-
-Strengthening Python programming, OOP and advanced concepts.
-
 </td>
-<td align="center" width="50%">
+<td width="50%" valign="top">
 
-### 🤖 Machine Learning
+### 💻 More Projects
 
-Exploring algorithms, model training and prediction.
+Explore my other repositories and development journey.
 
-</td>
-</tr>
-
-<tr>
-<td align="center" width="50%">
-
-### 🧠 Deep Learning
-
-Understanding neural networks and intelligent models.
-
-</td>
-<td align="center" width="50%">
-
-### ✨ Generative AI
-
-Exploring generative AI technologies and applications.
-
-</td>
-</tr>
-
-<tr>
-<td align="center" width="50%">
-
-### 💡 Data Structures & Algorithms
-
-Improving logical thinking and problem-solving skills.
-
-</td>
-<td align="center" width="50%">
-
-### 📊 Data Analytics
-
-Learning data processing, analysis and visualization.
-
-</td>
-</tr>
-
-<tr>
-<td align="center" colspan="2">
-
-### 📱 Mobile App Development
-
-Exploring Dart, Flutter and application development.
+<a href="https://github.com/poojithaanburaj?tab=repositories">
+<img src="https://img.shields.io/badge/ALL%20REPOSITORIES-4B168C?style=for-the-badge" />
+</a>
 
 </td>
 </tr>
@@ -323,81 +138,89 @@ Exploring Dart, Flutter and application development.
 
 ---
 
-<h2 align="center">✦ LINKEDIN & PROFESSIONAL NETWORKING ✦</h2>
+## 📚 CURRENTLY LEARNING
 
 <div align="center">
 
-I'm interested in connecting with developers, AI enthusiasts, professionals and technology communities.
-
-I'm open to internship opportunities, collaborations and meaningful projects in Artificial Intelligence, Machine Learning and Data Analytics.
+<img src="https://img.shields.io/badge/ADVANCED%20PYTHON-6C3BDB?style=for-the-badge" />
+<img src="https://img.shields.io/badge/MACHINE%20LEARNING-4B168C?style=for-the-badge" />
 
 <br/>
 
-<a href="https://www.linkedin.com/in/poojitha-anburaj-842166327">
-<img src="https://img.shields.io/badge/CONNECT%20WITH%20ME-6C3BDB?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+<img src="https://img.shields.io/badge/DEEP%20LEARNING-6C3BDB?style=for-the-badge" />
+<img src="https://img.shields.io/badge/GENERATIVE%20AI-4B168C?style=for-the-badge" />
 
-<br/><br/>
+<br/>
 
-<a href="https://www.linkedin.com/in/poojitha-anburaj-842166327">
-<img src="https://img.shields.io/badge/LINKEDIN%20PROFILE-09060F?style=for-the-badge&logo=linkedin&logoColor=8B5CF6"/>
-</a>
+<img src="https://img.shields.io/badge/DATA%20ANALYTICS-6C3BDB?style=for-the-badge" />
+<img src="https://img.shields.io/badge/DATA%20STRUCTURES%20AND%20ALGORITHMS-4B168C?style=for-the-badge" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/MOBILE%20APP%20DEVELOPMENT-6C3BDB?style=for-the-badge" />
 
 </div>
 
 ---
 
-<h2 align="center">✦ CONNECT WITH ME ✦</h2>
+## 📊 GITHUB STATISTICS
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=poojithaanburaj&amp;show_icons=true&amp;hide_border=true&amp;bg_color=09060F&amp;title_color=8B5CF6&amp;icon_color=6C3BDB&amp;text_color=FFFFFF" height="180" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=poojithaanburaj&amp;layout=compact&amp;hide_border=true&amp;bg_color=09060F&amp;title_color=8B5CF6&amp;text_color=FFFFFF" height="180" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=poojithaanburaj&amp;hide_border=true&amp;background=09060F&amp;ring=6C3BDB&amp;fire=8B5CF6&amp;currStreakLabel=8B5CF6&amp;sideLabels=FFFFFF&amp;dates=A78BFA" width="80%" />
+
+</div>
+
+---
+
+## 🐍 CONTRIBUTION SNAKE
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/poojithaanburaj/poojithaanburaj/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake" />
+
+</div>
+
+---
+
+## 🌐 CONNECT WITH ME
 
 <div align="center">
 
 <a href="https://github.com/poojithaanburaj">
-<img src="https://img.shields.io/badge/GitHub-09060F?style=for-the-badge&logo=github&logoColor=8B5CF6"/>
+<img src="https://img.shields.io/badge/GITHUB-09060F?style=for-the-badge&amp;logo=github&amp;logoColor=white" />
 </a>
 
 <a href="https://www.linkedin.com/in/poojitha-anburaj-842166327">
-<img src="https://img.shields.io/badge/LinkedIn-09060F?style=for-the-badge&logo=linkedin&logoColor=8B5CF6"/>
+<img src="https://img.shields.io/badge/LINKEDIN-6C3BDB?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" />
 </a>
 
 <a href="mailto:Poojithaanburaj@gmail.com">
-<img src="https://img.shields.io/badge/Email-09060F?style=for-the-badge&logo=gmail&logoColor=8B5CF6"/>
+<img src="https://img.shields.io/badge/EMAIL-4B168C?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" />
 </a>
 
 <br/><br/>
 
-📍 Tamil Nadu, India
-
-📧 Poojithaanburaj@gmail.com
-
-💼 Open to Internship Opportunities and Technical Collaborations
+<h3>✨ Let's Connect, Collaborate and Build Something Amazing!</h3>
 
 </div>
 
 ---
 
-<!-- FOOTER -->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=160&section=footer&color=0:6C3BDB,45:4B168C,75:160B2B,100:09060F&animation=fadeIn"/>
+<h3>💜 LEARNING TODAY. BUILDING TOMORROW.</h3>
 
-### Thanks for visiting my profile! 💜
-
-**Let's connect, collaborate and build something amazing together.**
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=500&lines=Keep+Learning.;Keep+Building.;Keep+Innovating.;The+Future+is+Intelligent."/>
-
-<br/>
-
-<sub>Designed with 💜 by Poojitha Anburaj</sub>
-
-<br/>
-
-<sub>© 2026 Poojitha Anburaj | AI & Data Science</sub>
+**Innovating with Artificial Intelligence.**
 
 </div>
+
 
 
 
