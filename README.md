@@ -1,4 +1,3 @@
-````markdown
 <!-- ===================================================================
      Poojitha Anburaj | GitHub Profile README
      Theme: Royal Purple + Midnight Black
@@ -375,4 +374,3 @@ jobs:
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C3BDB,55:4B168C,100:09060F&height=170&section=footer&text=Let's%20Build%20Something%20Amazing&fontSize=28&fontColor=FFFFFF&fontAlignY=65&animation=fadeIn" alt="Footer banner" width="100%" />
 
 </div>
-````
