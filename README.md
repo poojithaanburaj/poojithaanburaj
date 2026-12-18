@@ -1,8 +1,10 @@
 <div align="center">
 
-<!-- ROYAL PURPLE HEADER -->
+<!-- MIDNIGHT PURPLE HEADER -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:09060F,45:160B2B,75:4B168C,100:6C3BDB&fontColor=FFFFFF&fontSize=42&fontAlignY=38&desc=ASPIRING%20AI%20ENGINEER%20%7C%20AI%20%26%20DATA%20SCIENCE&descSize=15&descAlignY=60&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;height=220&amp;color=0:09060F,45:160B2B,75:4B168C,100:6C3BDB&amp;fontColor=FFFFFF&amp;fontSize=42&amp;fontAlignY=38&amp;desc=ASPIRING%20AI%20ENGINEER%20%7C%20AI%20%26%20DATA%20SCIENCE&amp;descSize=15&amp;descAlignY=60&amp;animation=fadeIn" />
+
+</div>
 
 # Hey there, I'm Poojitha 👋
 
@@ -185,7 +187,7 @@ I'm continuously developing my technical skills and exploring new project ideas.
 <details>
 <summary><b>📌 Future Project Template</b></summary>
 
-```markdown
+
 ### Project Name
 
 Short description of the project.
@@ -200,7 +202,7 @@ Short description of the project.
 
 **Repository:**
 [View Project](YOUR_REPOSITORY_URL)
-```
+
 
 </details>
 
