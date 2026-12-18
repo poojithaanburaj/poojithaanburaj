@@ -34,31 +34,37 @@
 
 ## 👩‍💻 About Me
 
-<table align="center" width="100%">
-  <tr>
-    <td width="65%" valign="top">
+<h2 align="center">👩‍💻 About Me</h2>
 
-🎓 I'm a **3rd-year B.Tech Artificial Intelligence and Data Science** student at **Annapoorana Engineering College**, Tamil Nadu, India.
+<table>
+<tr>
+<td width="65%" valign="middle">
 
-🐍 Learning **Python**, **Java** and **Dart**.
+### Hi, I'm Poojitha Anburaj!
 
-🤖 Exploring **Artificial Intelligence** and **Machine Learning**.
+🎓 3rd-year B.Tech AI & DS student at Annapoorana Engineering College.
 
-📊 Interested in **Data Science** and **Data Analytics**.
+💻 Learning Python, Java and Dart.
 
-🛠️ Developing **practical projects** that solve real problems.
+🤖 Exploring Artificial Intelligence and Machine Learning.
 
-🚀 Aspiring **AI Engineer**, continuously learning new technologies.
+📊 Interested in Data Science and Data Analytics.
 
-    </td>
-    <td width="35%" align="center" valign="middle">
-      <!-- Replace this banner with your own AI/developer-themed image if you like -->
-      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:09060F,50:4B168C,100:6C3BDB&height=260&section=header&text=%7B%20AI%20%7D&fontSize=64&fontColor=FFFFFF&desc=Build.%20Learn.%20Evolve.&descSize=16&descAlignY=70&descColor=8B5CF6" alt="AI developer themed banner" width="100%" />
-    </td>
-  </tr>
+🚀 Developing practical projects.
+
+🎯 Aspiring AI Engineer.
+
+🌱 Continuously learning new technologies.
+
+</td>
+<td width="35%" align="center">
+
+<img src="https://raw.githubusercontent.com/rajput2107/rajput2107/master/Assets/Developer.gif" width="100%" alt="Developer"/>
+
+</td>
+</tr>
 </table>
 
----
 
 ## 🧰 Technical Skills
 
