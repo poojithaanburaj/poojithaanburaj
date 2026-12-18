@@ -136,80 +136,70 @@ An AI-powered community assistance platform designed to classify assistance requ
 
 ## 🚀 More Projects
 
+
+<h2 align="center">🚀 MORE PROJECTS</h2>
+
 <p align="center">
-  <i>Exploring ideas, developing solutions and building my technical skills.</i>
+  <i>Turning ideas into practical technology projects.</i>
 </p>
 
 <table width="100%">
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
-<h3 align="center">🛒 Amazon Product Recommendation System</h3>
+<img src="https://opengraph.githubassets.com/1/poojithaanburaj/amazon-product-recommendation-system" width="100%" alt="Amazon Recommendation Project"/>
 
-<p align="center">
-A product recommendation system project.
-</p>
+<h3>🛒 Amazon Product Recommendation System</h3>
 
-<p align="center">
-<img src="https://img.shields.io/badge/PROJECT-Royal%20Purple-6C3BDB?style=for-the-badge&labelColor=120B1D"/>
-</p>
+<img src="https://img.shields.io/badge/PRODUCT%20RECOMMENDATION-6C3BDB?style=flat-square&labelColor=09060F"/>
 
-<p align="center">
+<p>A product recommendation system project.</p>
+
 <a href="https://github.com/poojithaanburaj/amazon-product-recommendation-system">
-<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-6C3BDB?style=for-the-badge&logo=github&logoColor=white&labelColor=120B1D"/>
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-6C3BDB?style=for-the-badge&logo=github&logoColor=white&labelColor=09060F"/>
 </a>
-</p>
 
 </td>
-<td width="50%" valign="top">
 
-<h3 align="center">🤖 AI Disaster Rescue Robot Simulator</h3>
+<td width="50%" valign="top" align="center">
 
-<p align="center">
-A simulator project exploring AI-driven disaster rescue.
-</p>
+<img src="https://opengraph.githubassets.com/1/poojithaanburaj/AI_Disaster_Rescue_robot_simulator" width="100%" alt="AI Disaster Rescue Robot"/>
 
-<p align="center">
-<img src="https://img.shields.io/badge/PROJECT-Royal%20Purple-6C3BDB?style=for-the-badge&labelColor=120B1D"/>
-</p>
+<h3>🤖 AI Disaster Rescue Robot Simulator</h3>
 
-<p align="center">
+<img src="https://img.shields.io/badge/AI%20%26%20ROBOTICS-6C3BDB?style=flat-square&labelColor=09060F"/>
+
+<p>A simulator project exploring AI-driven disaster rescue.</p>
+
 <a href="https://github.com/poojithaanburaj/AI_Disaster_Rescue_robot_simulator">
-<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-6C3BDB?style=for-the-badge&logo=github&logoColor=white&labelColor=120B1D"/>
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-6C3BDB?style=for-the-badge&logo=github&logoColor=white&labelColor=09060F"/>
 </a>
-</p>
 
 </td>
 </tr>
+
 <tr>
-<td colspan="2" valign="top">
+<td colspan="2" align="center" valign="top">
 
-<h3 align="center">📊 COVID-19 Graph Analyzer</h3>
+<img src="https://opengraph.githubassets.com/1/poojithaanburaj/covid19_graph_analyzer" width="75%" alt="COVID-19 Graph Analyzer"/>
 
-<p align="center">
-A project focused on graph-based COVID-19 data analysis.
-</p>
+<h3>📊 COVID-19 Graph Analyzer</h3>
 
-<p align="center">
-<img src="https://img.shields.io/badge/PROJECT-Royal%20Purple-6C3BDB?style=for-the-badge&labelColor=120B1D"/>
-</p>
+<img src="https://img.shields.io/badge/DATA%20ANALYSIS-6C3BDB?style=flat-square&labelColor=09060F"/>
 
-<p align="center">
+<p>A project focused on graph-based COVID-19 data analysis.</p>
+
 <a href="https://github.com/poojithaanburaj/covid19_graph_analyzer">
-<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-6C3BDB?style=for-the-badge&logo=github&logoColor=white&labelColor=120B1D"/>
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-6C3BDB?style=for-the-badge&logo=github&logoColor=white&labelColor=09060F"/>
 </a>
-</p>
 
 </td>
 </tr>
 </table>
 
----
-
 <p align="center">
-  <b>💜 More innovative projects coming soon!</b>
+  <b>💜 More projects coming soon!</b>
 </p>
-
 
 ## 💼 LinkedIn Professional Profile
 
