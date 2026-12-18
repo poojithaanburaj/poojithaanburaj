@@ -133,74 +133,83 @@ An AI-powered community assistance platform designed to classify assistance requ
   </tr>
 </table>
 
-### 📁 More Projects
 
-<table align="center" width="100%">
-  <tr>
-    <td width="33%" valign="top" align="center">
+## 🚀 More Projects
 
-<h4>Amazon Product Recommendation System</h4>
+<p align="center">
+  <i>Exploring ideas, developing solutions and building my technical skills.</i>
+</p>
 
-A recommendation system project.
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-<sub><b>Technologies:</b> [Add details]</sub>
+<h3 align="center">🛒 Amazon Product Recommendation System</h3>
 
+<p align="center">
+A product recommendation system project.
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/PROJECT-Royal%20Purple-6C3BDB?style=for-the-badge&labelColor=120B1D"/>
+</p>
+
+<p align="center">
 <a href="https://github.com/poojithaanburaj/amazon-product-recommendation-system">
-  <img src="https://img.shields.io/badge/Repository-09060F?style=for-the-badge&logo=github&logoColor=white&labelColor=09060F&color=6C3BDB" alt="Amazon Product Recommendation System Repository" />
+<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-6C3BDB?style=for-the-badge&logo=github&logoColor=white&labelColor=120B1D"/>
 </a>
+</p>
 
-    </td>
-    <td width="33%" valign="top" align="center">
+</td>
+<td width="50%" valign="top">
 
-<h4>AI Disaster Rescue Robot Simulator</h4>
+<h3 align="center">🤖 AI Disaster Rescue Robot Simulator</h3>
 
-A simulator project for AI-driven disaster rescue.
+<p align="center">
+A simulator project exploring AI-driven disaster rescue.
+</p>
 
-<sub><b>Technologies:</b> [Add details]</sub>
+<p align="center">
+<img src="https://img.shields.io/badge/PROJECT-Royal%20Purple-6C3BDB?style=for-the-badge&labelColor=120B1D"/>
+</p>
 
+<p align="center">
 <a href="https://github.com/poojithaanburaj/AI_Disaster_Rescue_robot_simulator">
-  <img src="https://img.shields.io/badge/Repository-09060F?style=for-the-badge&logo=github&logoColor=white&labelColor=09060F&color=6C3BDB" alt="AI Disaster Rescue Robot Simulator Repository" />
+<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-6C3BDB?style=for-the-badge&logo=github&logoColor=white&labelColor=120B1D"/>
 </a>
+</p>
 
-    </td>
-    <td width="33%" valign="top" align="center">
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
-<h4>COVID-19 Graph Analyzer</h4>
+<h3 align="center">📊 COVID-19 Graph Analyzer</h3>
 
-A project for analyzing and graphing COVID-19 data.
+<p align="center">
+A project focused on graph-based COVID-19 data analysis.
+</p>
 
-<sub><b>Technologies:</b> [Add details]</sub>
+<p align="center">
+<img src="https://img.shields.io/badge/PROJECT-Royal%20Purple-6C3BDB?style=for-the-badge&labelColor=120B1D"/>
+</p>
 
+<p align="center">
 <a href="https://github.com/poojithaanburaj/covid19_graph_analyzer">
-  <img src="https://img.shields.io/badge/Repository-09060F?style=for-the-badge&logo=github&logoColor=white&labelColor=09060F&color=6C3BDB" alt="COVID-19 Graph Analyzer Repository" />
+<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-6C3BDB?style=for-the-badge&logo=github&logoColor=white&labelColor=120B1D"/>
 </a>
+</p>
 
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
 
-<!--
-  ============ REUSABLE PROJECT TEMPLATE (copy into a <td> above) ============
-  <td width="33%" valign="top" align="center">
-
-  <h4>PROJECT NAME</h4>
-
-  Short description.
-
-  <sub><b>Technologies:</b> TECH 1, TECH 2</sub><br/>
-  <sub><b>Features:</b> FEATURE 1, FEATURE 2</sub>
-
-  <a href="https://github.com/poojithaanburaj/REPO-NAME">
-    <img src="https://img.shields.io/badge/Repository-09060F?style=for-the-badge&logo=github&logoColor=white&labelColor=09060F&color=6C3BDB" alt="Repository" />
-  </a>
-  <a href="LIVE-DEMO-URL">
-    <img src="https://img.shields.io/badge/Live%20Demo-09060F?style=for-the-badge&logo=vercel&logoColor=white&labelColor=09060F&color=8B5CF6" alt="Live Demo" />
-  </a>   <- include only if a live demo exists
-
-  </td>
--->
-
 ---
+
+<p align="center">
+  <b>💜 More innovative projects coming soon!</b>
+</p>
+
 
 ## 💼 LinkedIn Professional Profile
 
